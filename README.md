@@ -10,6 +10,7 @@
 
 💻 Skills
 - Python
+- java
 - C
 - Git & GitHub
 - HTML
